@@ -159,6 +159,20 @@
       .reflection details p{padding:0 17px 20px}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+    /* A simple song to accompany the letter. */
+    .song-strip{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .song-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,395px);gap:34px;align-items:center;padding:35px 0}
+    .song-heading{font:400 clamp(30px,3.8vw,43px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.025em;margin:8px 0 6px;color:var(--ink)}
+    .song-artist{font-size:13px;color:var(--leaf);margin:0 0 14px}
+    .song-message{font-size:15px;line-height:1.8;color:#58645c;max-width:495px;margin:0}
+    .song-video{aspect-ratio:16 / 9;overflow:hidden;border-radius:9px;border:1px solid #d3dbce;background:linear-gradient(135deg,#d8e5d6,#f5e6d2);box-shadow:0 12px 35px rgba(39,52,43,.07)}
+    .song-video iframe{display:block;width:100%;height:100%;border:0}
+    .song-play{width:100%;height:100%;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:transparent;color:var(--leaf);font-size:13px;font-weight:700}
+    .song-play-disc{display:grid;place-items:center;padding-left:3px;width:60px;height:60px;border-radius:50%;background:var(--leaf);color:#fffef9;font-size:22px;box-shadow:0 10px 24px rgba(58,83,62,.17);transition:transform .2s}
+    .song-play:hover .song-play-disc{transform:scale(1.06)}
+    .song-link{display:inline-block;margin-top:12px;font-size:12px;text-underline-offset:3px;color:var(--leaf)}
+    @media(max-width:700px){.song-inner{grid-template-columns:1fr;gap:21px;padding:37px 0}.song-video{max-width:480px;width:100%}.song-heading{font-size:35px}.song-message{font-size:14px}}
   </style>
 </head>
 <body>
@@ -184,6 +198,23 @@
         <span class="orbit-chip chip-two" aria-hidden="true">Trust</span>
         <span class="orbit-chip chip-three" aria-hidden="true">Freedom</span>
         <div class="compass-center"><span class="tiny">Always remember</span><p>Your future belongs to you.</p><span class="star" aria-hidden="true">✧</span></div>
+      </div>
+    </section>
+    <section class="song-strip" aria-labelledby="songTitle">
+      <div class="song-inner container">
+        <div>
+          <span class="eyebrow">A song for you ♡</span>
+          <h2 class="song-heading" id="songTitle">Count on Me</h2>
+          <p class="song-artist">Bruno Mars</p>
+          <p class="song-message">I added this song for you to listen to while you read, because its lyrics mean a lot to me. ♡</p>
+          <a class="song-link" href="https://www.youtube.com/watch?v=6k8cpUkKK4c" target="_blank" rel="noopener noreferrer">Listen on YouTube if the player doesn't load</a>
+        </div>
+        <div class="song-video" id="songVideo">
+          <button type="button" class="song-play" id="songPlayButton" aria-label="Play Count on Me by Bruno Mars">
+            <span class="song-play-disc" aria-hidden="true">▶</span>
+            <span>Press play ♡</span>
+          </button>
+        </div>
       </div>
     </section>
     <section class="intro-band" id="begin" aria-label="The heart of this letter">
@@ -300,6 +331,17 @@
   <footer class="footer container"><span>Written with respect for your heart and your choices.</span><span>For Roby ♡</span></footer>
   <script>
     (() => {
+      const songPlayButton = document.getElementById('songPlayButton');
+      const songVideo = document.getElementById('songVideo');
+      songPlayButton.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/6k8cpUkKK4c?autoplay=1&playsinline=1&rel=0';
+        iframe.title = 'Bruno Mars — Count on Me (Official Lyric Video)';
+        iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allowFullscreen = true;
+        songVideo.replaceChildren(iframe);
+      });
       const progress = document.getElementById('readingProgress');
       const updateProgress = () => {
         const max = document.documentElement.scrollHeight - window.innerHeight;
