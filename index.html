@@ -2,218 +2,322 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0c1426">
-  <meta name="description" content="An evening note for Roby, about being close across the distance, finding peace, and choosing to care for each other.">
-  <meta property="og:title" content="At the end of the day, I find you. — For Roby">
-  <meta property="og:description" content="Two different days. One little place to meet. A note from my heart to yours.">
-  <title>At the End of the Day, I Find You — For Roby</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="A personal letter to Roby about love without conditions, safety, wisdom, and the freedom to choose her own future.">
+  <meta property="og:title" content="For the Life You Deserve — A Letter for Roby">
+  <meta property="og:description" content="I want to be a safe place in your life, never a voice that chooses your future for you.">
+  <title>For the Life You Deserve — For Roby</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400,0,0;0,9..144,500,0,0;0,9..144,600,0,0;1,9..144,400,0,0;1,9..144,500,0,0&display=swap" rel="stylesheet">
   <style>
-    :root{
-      color-scheme:dark;
-      --night:#0c1426;--night2:#101d31;--panel:#17243b;--panel2:#1a2b40;
-      --cream:#fff0da;--ink:#edf0ed;--muted:#b9c6cf;--dim:#91a5b4;
-      --gold:#f2c993;--gold2:#deaa70;--teal:#b6ddd0;--border:rgba(217,231,226,.14);
-      font-family:"DM Sans",system-ui,sans-serif;
+    :root {
+      color-scheme: light;
+      --paper:#f7f5ef;
+      --ivory:#fffef9;
+      --ink:#25342d;
+      --leaf:#536b59;
+      --leaf-pale:#e7ede5;
+      --gold:#a8794b;
+      --gold-soft:#e9cfad;
+      --clay:#b36e59;
+      --muted:#6b736e;
+      --line:#dcded3;
+      --shadow:0 24px 70px rgba(39,52,43,.07);
+      font-family:"DM Sans",Arial,sans-serif;
     }
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden;background:var(--night);color:var(--ink)}
-    body:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:900px;pointer-events:none;background:radial-gradient(ellipse at 77% 10%,rgba(84,115,143,.20),transparent 52%),radial-gradient(ellipse at 10% 45%,rgba(186,125,85,.10),transparent 55%)}
-    button,a{font:inherit}a{color:var(--gold)}a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:5px}button{cursor:pointer}button:disabled{cursor:default}
-    .layout{width:min(1100px,calc(100% - 48px));margin:0 auto}.mini{font-family:Manrope,sans-serif;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
-    .site-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:29px 0 18px;border-bottom:1px solid var(--border)}
-    .mark{font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;font-style:italic;color:var(--cream);letter-spacing:.025em}.mark i{color:var(--gold);font-style:normal}.head-note{font-size:11px;color:var(--dim);letter-spacing:.09em;text-transform:uppercase;text-align:right}
-    .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center;padding:72px 0 75px;min-height:580px}
-    .eyebrow{color:var(--teal);margin-bottom:24px}.eyebrow span{color:var(--gold);padding-right:9px}
-    h1,h2,h3,p{margin-top:0}.hero h1{font:500 clamp(57px,6.25vw,94px)/.99 "Cormorant Garamond",Georgia,serif;letter-spacing:-.027em;margin:0 0 27px;color:var(--cream)}
-    .hero h1 em{font-weight:400;color:var(--gold);display:block}.lead{font-size:17px;line-height:1.9;max-width:505px;color:var(--muted);margin-bottom:30px}
-    .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px}.main-cta{border:none;padding:16px 22px;background:var(--gold);color:#263247;border-radius:5px;font:800 12px Manrope,sans-serif;letter-spacing:.035em;transition:transform .2s,background .2s}.main-cta:hover{transform:translateY(-2px);background:#f9d7a8}.soft-note{color:var(--dim);font-size:12px}
-    .scene-area{min-width:0}.scene-frame{position:relative;border-radius:160px 160px 13px 13px;overflow:hidden;isolation:isolate;border:1px solid rgba(247,215,167,.2);box-shadow:0 25px 100px rgba(0,0,0,.24);background:linear-gradient(180deg,#122c44 0%,#233d51 55%,#5c5860 100%);aspect-ratio:1.1/1}
-    .scene-frame:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 65px rgba(16,23,36,.33);pointer-events:none}.scene-frame svg{position:absolute;inset:0;width:100%;height:100%}
-    .scene-frame .light-window{transition:fill 1.1s ease,filter 1.1s ease;fill:#7f857e}.scene-frame .bridge{opacity:.15;transition:opacity 1.2s}.scene-frame.lit .light-window{fill:#ffdf9d;filter:drop-shadow(0 0 9px rgba(255,214,140,.75))}.scene-frame.lit .bridge{opacity:1}
-    .scene-switch{border:1px solid rgba(243,213,171,.36);background:rgba(13,26,43,.65);color:#ffdeb4;border-radius:3px;font-size:12px;padding:12px 16px;margin:17px auto 0;display:block;min-height:44px;transition:background .2s}.scene-switch:hover{background:#233951}
-    .scene-caption{display:block;font-size:11px;text-align:center;color:var(--dim);letter-spacing:.06em;margin-top:12px;min-height:20px}
-    .music-bar{background:linear-gradient(120deg,#1a2b40,#16283a);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-    .music-inner{display:grid;grid-template-columns:1fr minmax(200px,340px);align-items:center;gap:26px;padding:26px 0}.music-inner .mini{color:var(--gold)}
-    .music-inner h2{font:500 clamp(26px,3vw,37px)/1.1 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:7px 0 5px}.music-inner p{color:var(--muted);font-size:13px;line-height:1.7;max-width:500px;margin:0}
-    .music-player{position:relative;aspect-ratio:16/9;border:1px solid rgba(250,219,167,.22);border-radius:8px;overflow:hidden;background:linear-gradient(145deg,#13283c,#325466)}
-    .music-player iframe{display:block;width:100%;height:100%;border:0}.music-start{width:100%;height:100%;border:0;background:transparent;color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}
-    .play-disc{width:58px;height:58px;border:1px solid rgba(252,224,184,.45);border-radius:50%;display:grid;place-items:center;color:#f8d39d;font-size:22px;transition:transform .2s}.music-start:hover .play-disc{transform:scale(1.08)}
-    .music-start small{font-size:12px;color:#f0dac2}.music-fallback{font-size:11px;color:var(--dim);margin-top:9px;display:inline-block;text-decoration:underline;text-underline-offset:3px}
-    .letter-shell{padding:90px 0 88px}.opening{max-width:760px;margin:0 auto 68px}.opening .mini{color:var(--gold)}
-    .opening p{font:400 clamp(30px,4.4vw,51px)/1.26 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:18px 0}.opening p em{color:var(--gold)}
-    .chapter{display:grid;grid-template-columns:205px minmax(0,1fr);gap:58px;align-items:start;padding:51px 0;border-top:1px solid var(--border)}
-    .chapter-id{position:sticky;top:24px;color:var(--gold);font:700 11px Manrope,sans-serif;letter-spacing:.17em;text-transform:uppercase;padding-top:12px}
-    .chapter-body{max-width:710px}.chapter h2{font:500 clamp(39px,5vw,57px)/1.04 "Cormorant Garamond",Georgia,serif;color:var(--cream);letter-spacing:-.01em;margin:0 0 23px}
-    .chapter p{font-size:16px;line-height:2;color:var(--muted);margin:0 0 19px}.chapter p:last-child{margin-bottom:0}.chapter strong{color:var(--cream);font-weight:600}
-    .quote-line{color:var(--teal)!important;font:italic 500 clamp(24px,3.3vw,35px)/1.45 "Cormorant Garamond",Georgia,serif!important;margin:23px 0!important}
-    .dayband{margin:24px 0 10px;padding:25px;border:1px solid var(--border);background:rgba(32,53,73,.50);border-radius:7px;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center}
-    .dayband .person{font-family:Manrope,sans-serif;color:var(--cream);font-size:13px;font-weight:800}.dayband .tiny{color:var(--dim);line-height:1.7;font-size:12px;margin:7px 0 0}.dayband .connector{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:38px}
-    .pull{margin:55px 0 15px;padding:35px 32px;background:linear-gradient(125deg,rgba(55,74,84,.65),rgba(29,50,69,.55));border-left:3px solid var(--gold);max-width:770px}
-    .pull p{margin:0;font:italic 400 clamp(30px,3.7vw,43px)/1.28 "Cormorant Garamond",Georgia,serif;color:var(--cream)}
-    .end-section{padding:58px 0 85px;text-align:center;background:radial-gradient(ellipse at 50% 25%,rgba(238,178,113,.11),transparent 63%),#0e192b;border-top:1px solid var(--border)}
-    .end-section .mini{color:var(--gold)}.end-section h2{font:400 clamp(48px,6vw,75px)/1 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:20px 0}.end-section h2 em{color:var(--gold)}
-    .end-section .end-copy{max-width:650px;margin:0 auto 24px;color:var(--muted);font-size:16px;line-height:1.9}.end-section .small-promise{color:var(--teal);font-size:14px;line-height:1.85;max-width:600px;margin:21px auto 0}
-    .end-ornament{display:flex;gap:13px;align-items:center;justify-content:center;margin:37px auto;color:var(--gold)}.end-ornament:before,.end-ornament:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#c4a47c);width:80px}.end-ornament:after{transform:rotate(180deg)}
-    .footer{padding:25px 0 40px;text-align:center;color:var(--dim);font-size:12px;letter-spacing:.03em}
-    .fadein{opacity:1;transform:none}.fadein.is-visible{opacity:1;transform:none}
-    @media(max-width:800px){.layout{width:min(620px,calc(100% - 34px))}.hero{display:flex;flex-direction:column;align-items:stretch;gap:37px;min-height:0;padding:55px 0 54px}.hero h1{font-size:clamp(60px,13.5vw,90px)}.scene-area{max-width:530px;width:100%;align-self:center}.scene-frame{max-height:400px}.music-inner{grid-template-columns:1fr;gap:20px}.music-player{max-width:520px}.letter-shell{padding:66px 0}.chapter{grid-template-columns:1fr;gap:12px;padding:37px 0}.chapter-id{position:static;padding-top:0}.opening{margin-bottom:48px}.dayband{gap:9px;padding:20px 14px}.dayband .person{font-size:11px}.dayband .tiny{font-size:11px}}
-    @media(max-width:415px){.hero h1{font-size:clamp(55px,13.7vw,67px)}.head-note{max-width:125px;font-size:9px}.lead{font-size:15px;line-height:1.8}.chapter h2{font-size:43px}.chapter p{font-size:15px;line-height:1.85}.opening p{font-size:35px}.dayband{grid-template-columns:1fr;gap:6px;text-align:center}.dayband .connector{font-size:27px;line-height:1.2}.end-section{padding:49px 0 64px}.end-section h2{font-size:57px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.fadein{opacity:1;transform:none}}
-
-    /* A final personal moment, added without changing the rest of the page. */
-    .kiss-ending{padding:65px 18px 80px;text-align:center;background:#0c1426;border-top:1px solid var(--border)}
-    .kiss-ending .kiss-kicker{display:block;color:var(--gold);margin-bottom:24px}
-    .kiss-portrait{margin:0 auto;max-width:360px}
-    .kiss-portrait img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(242,201,147,.35);box-shadow:0 20px 65px rgba(0,0,0,.37)}
-    .kiss-portrait figcaption{margin-top:28px;color:var(--muted);font-size:16px;line-height:1.85}
-    .kiss-portrait figcaption strong{display:block;font:italic 500 clamp(36px,7vw,51px)/1.1 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin-bottom:14px}
-    .kiss-portrait figcaption span{display:block;max-width:370px;margin:auto}
-    @media(max-width:415px){.kiss-ending{padding:52px 22px 67px}.kiss-portrait{max-width:325px}.kiss-portrait figcaption{font-size:15px}}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:var(--paper);overflow-x:hidden}
+    body::before{content:"";position:absolute;inset:0 0 auto;height:860px;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 10%,#e9ece3 0%,transparent 55%),radial-gradient(ellipse at 7% 45%,#f6e9db 0%,transparent 48%)}
+    button,a{font:inherit}
+    a{color:var(--leaf)}
+    button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+    button{cursor:pointer}
+    [hidden]{display:none!important}
+    .container{width:min(1100px,calc(100% - 56px));margin:0 auto}
+    .serif{font-family:Fraunces,Georgia,serif}
+    .eyebrow{font-size:10px;font-weight:700;letter-spacing:.19em;text-transform:uppercase;color:var(--leaf)}
+    .progress{position:fixed;top:0;left:0;width:100%;height:3px;background:transparent;z-index:100;pointer-events:none}
+    .progress span{display:block;height:100%;width:0;background:var(--clay)}
+    .top{padding:32px 0 21px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line)}
+    .brand{font:500 26px Fraunces,Georgia,serif;letter-spacing:-.04em}
+    .brand em{color:var(--clay)}
+    .top-meta{text-align:right;letter-spacing:.13em;font-size:10px;line-height:1.7;text-transform:uppercase;color:var(--muted);font-weight:700}
+    .hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(315px,.8fr);gap:58px;align-items:center;min-height:650px;padding:82px 0 100px}
+    .hero .eyebrow{display:flex;align-items:center;gap:13px}
+    .eyebrow .dash{width:28px;height:1px;background:var(--gold)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:400 clamp(60px,6.8vw,103px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.055em;color:var(--ink);margin:28px 0 29px}
+    h1 em{font-weight:400;color:var(--clay)}
+    .lead{font-size:17px;line-height:1.9;color:#58645c;max-width:540px;margin-bottom:31px}
+    .read-btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;text-decoration:none;border:none;border-radius:999px;padding:17px 23px;background:var(--leaf);color:#fffef9;font-size:13px;font-weight:700;box-shadow:0 10px 24px rgba(58,83,62,.15);transition:transform .2s,background .2s}
+    .read-btn:hover{background:#405848;transform:translateY(-2px)}
+    .small-under{font-size:12px;color:var(--muted);margin:17px 0 0}
+    .compass{position:relative;width:min(100%,438px);aspect-ratio:1;display:grid;place-items:center;margin:auto;isolation:isolate}
+    .compass::before{content:"";position:absolute;width:92%;height:92%;border-radius:50%;background:radial-gradient(circle,#fdfcf6 12%,#f0eee3 58%,#e8eadf 100%);box-shadow:var(--shadow)}
+    .orbit{position:absolute;border:1px solid rgba(97,118,102,.35);border-radius:50%;transform:rotate(-18deg)}
+    .orbit.o1{width:94%;height:94%}.orbit.o2{width:74%;height:74%;border-color:rgba(168,121,75,.5)}.orbit.o3{width:53%;height:53%;border-color:rgba(97,118,102,.35)}
+    .compass .compass-center{position:relative;text-align:center;z-index:2;width:63%}
+    .compass .compass-center .tiny{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--leaf);font-weight:700}
+    .compass .compass-center p{font:italic 400 clamp(25px,2.65vw,38px)/1.24 Fraunces,Georgia,serif;margin:12px auto;color:var(--ink)}
+    .compass .compass-center .star{font-size:24px;color:var(--clay)}
+    .orbit-chip{position:absolute;z-index:3;border-radius:99px;padding:9px 13px;background:rgba(255,255,252,.9);border:1px solid var(--line);color:var(--leaf);font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:700;box-shadow:0 6px 18px rgba(39,52,43,.05)}
+    .chip-one{top:8%;left:2%}.chip-two{right:0;top:48%}.chip-three{bottom:10%;left:7%}
+    .intro-band{background:#e9ede5;border-top:1px solid #d9dfd6;border-bottom:1px solid #d9dfd6}
+    .intro-inner{display:grid;grid-template-columns:185px 1fr;gap:34px;padding:52px 0;align-items:center}
+    .intro-inner .eyebrow{line-height:1.6}
+    .intro-inner p{font:400 clamp(25px,3.45vw,43px)/1.35 Fraunces,Georgia,serif;letter-spacing:-.023em;margin:0;max-width:830px}
+    .intro-inner p em{color:var(--leaf)}
+    .letter{max-width:950px;margin:auto;padding:42px 0 40px}
+    .chapter{display:grid;grid-template-columns:176px minmax(0,1fr);gap:40px;padding:68px 0 61px;border-bottom:1px solid var(--line)}
+    .chapter-id{padding-top:9px;font-size:11px;font-weight:700;color:var(--clay);letter-spacing:.15em;text-transform:uppercase}
+    .chapter h2{font:400 clamp(36px,4.2vw,57px)/1.12 Fraunces,Georgia,serif;letter-spacing:-.037em;margin:0 0 25px}
+    .chapter p{font-size:16px;line-height:2.02;color:#566159;margin:0 0 20px}
+    .chapter p:last-child{margin-bottom:0}
+    .chapter strong{font-weight:700;color:#334d3b}
+    .chapter blockquote{border-left:2px solid var(--clay);margin:31px 0 20px;padding:2px 0 2px 22px;font:italic 400 clamp(23px,3vw,33px)/1.5 Fraunces,Georgia,serif;color:var(--leaf)}
+    .punctuation{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:28px 0 26px}
+    .punct-card{padding:25px;background:var(--ivory);border:1px solid var(--line);border-radius:3px;min-height:160px}
+    .punct-symbol{font:400 52px/1 Fraunces,Georgia,serif;color:var(--clay);display:block;margin-bottom:9px}
+    .punct-card h3{font-size:13px;letter-spacing:.03em;margin:0 0 8px;color:var(--ink)}
+    .punct-card p{font-size:13px;line-height:1.7;margin:0;color:var(--muted)}
+    .quote-break{padding:83px max(26px,calc((100vw - 950px)/2));text-align:center;background:#dfe5d9;border-top:1px solid #cdd7cb;border-bottom:1px solid #cdd7cb}
+    .quote-break .eyebrow{color:#5b745f}
+    .quote-break p{font:italic 400 clamp(30px,4.65vw,55px)/1.33 Fraunces,Georgia,serif;letter-spacing:-.03em;margin:18px auto 0;max-width:840px;color:#334b3a}
+    .reflection-wrap{background:var(--ivory);padding:85px 0 95px}
+    .reflection{max-width:910px;margin:auto}
+    .reflection h2{font:400 clamp(42px,5.1vw,65px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.035em;margin:13px 0 18px}
+    .reflection-intro{font-size:15px;line-height:1.85;color:var(--muted);max-width:650px;margin:0 0 29px}
+    .reflection details{background:var(--paper);margin-top:12px;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+    .reflection summary{cursor:pointer;list-style:none;padding:22px 25px;display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink);font-size:15px;font-weight:700}
+    .reflection summary::-webkit-details-marker{display:none}
+    .reflection summary::after{content:"+";font:400 27px Fraunces,Georgia,serif;color:var(--clay)}
+    .reflection details[open] summary::after{content:"−"}
+    .reflection details p{padding:0 25px 22px;margin:0;color:var(--muted);font-size:14px;line-height:1.85;max-width:760px}
+    .prayer{padding:95px 0 80px;text-align:center}
+    .prayer-card{max-width:810px;margin:auto;padding:60px clamp(24px,6vw,76px);border:1px solid #d4d9ce;background:linear-gradient(135deg,#e9eee6,#f6f5ed);box-shadow:var(--shadow);position:relative}
+    .prayer-card::before{content:"✳";position:absolute;left:50%;top:-22px;transform:translateX(-50%);font-size:30px;color:var(--clay);background:var(--paper);padding:2px 13px}
+    .prayer-card h2{font:400 clamp(42px,4.65vw,62px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.03em;margin:13px 0 24px}
+    .prayer-card p{color:#56645b;line-height:1.9;font-size:16px;margin:0 auto 19px;max-width:670px}
+    .prayer-card p:last-child{margin-bottom:0}
+    .signature{font:italic 400 29px Fraunces,Georgia,serif;color:var(--leaf);margin:25px 0 0!important}
+    .last-section{padding:0 0 105px;text-align:center}
+    .last-section .closing-label{display:block;margin-bottom:17px}
+    .last-section h2{font:400 clamp(43px,5vw,67px)/1.14 Fraunces,Georgia,serif;letter-spacing:-.045em;margin:0 auto 19px;max-width:790px}
+    .last-section .last-intro{color:var(--muted);font-size:14px;line-height:1.8;max-width:600px;margin:0 auto 30px}
+    .reveal-btn{border:1px solid var(--leaf);background:transparent;color:var(--leaf);border-radius:99px;padding:16px 23px;font-size:13px;font-weight:700;transition:background .2s,color .2s}
+    .reveal-btn:hover{background:var(--leaf);color:#fff}
+    .last-note{max-width:730px;margin:34px auto 0;background:#fdfcf7;border:1px solid #deded2;border-radius:5px;padding:34px clamp(22px,4vw,50px);box-shadow:var(--shadow);animation:unfold .5s ease both}
+    .last-note p{font:italic 400 clamp(23px,3vw,35px)/1.45 Fraunces,Georgia,serif;margin:0 0 14px}
+    .last-note small{color:var(--leaf);font-size:12px;line-height:1.8}
+    .footer{border-top:1px solid var(--line);padding:30px 0 35px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:12px}
+    .footer span:last-child{color:var(--leaf);font-weight:700}
+    @keyframes unfold{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:900px){
+      .hero{gap:25px;grid-template-columns:1fr 0.83fr;min-height:580px}
+      h1{font-size:clamp(54px,7.8vw,81px)}
+      .compass .compass-center p{font-size:clamp(19px,2.7vw,29px)}
+      .chip-one{left:-4%}.chip-two{right:-4%}
+      .letter,.reflection{width:calc(100% - 42px)}
+    }
+    @media(max-width:700px){
+      .container{width:calc(100% - 36px)}
+      .top{padding:24px 0 17px}
+      .brand{font-size:24px}
+      .top-meta{font-size:9px;max-width:130px}
+      .hero{display:flex;flex-direction:column;align-items:stretch;gap:36px;padding:56px 0 65px;min-height:0}
+      h1{font-size:clamp(57px,12.1vw,84px);margin:22px 0 24px}
+      .lead{font-size:16px;line-height:1.82}
+      .compass{width:min(92%,360px)}
+      .compass .compass-center p{font-size:clamp(24px,5.8vw,35px)}
+      .chip-one{left:-1%}.chip-two{right:-3%}.chip-three{left:5%}
+      .intro-inner{display:block;padding:43px 0}
+      .intro-inner .eyebrow{margin-bottom:18px}
+      .intro-inner p{font-size:clamp(29px,6.5vw,43px)}
+      .letter{padding:6px 0 25px}
+      .chapter{display:block;padding:49px 0 48px}
+      .chapter-id{display:block;margin-bottom:19px}
+      .chapter h2{font-size:clamp(35px,8.5vw,49px)}
+      .chapter p{font-size:15px;line-height:1.93}
+      .quote-break{padding:62px 27px}
+      .reflection-wrap{padding:65px 0 73px}
+      .reflection h2{font-size:45px}
+      .prayer{padding:70px 0 66px}
+      .prayer-card{padding:53px 22px 41px}
+      .last-section{padding-bottom:78px}
+      .footer{align-items:flex-start;flex-direction:column;gap:7px}
+    }
+    @media(max-width:410px){
+      .hero h1{font-size:clamp(49px,12.2vw,59px)}
+      .compass{width:92%}
+      .orbit-chip{padding:8px 9px;font-size:9px}
+      .punctuation{grid-template-columns:1fr}
+      .punct-card{min-height:0;padding:20px}
+      .reflection summary{font-size:14px;padding:19px 17px}
+      .reflection details p{padding:0 17px 20px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <header class="site-head layout">
-    <div class="mark">for Roby<i> ✦</i></div>
-    <div class="head-note">A little place between our days</div>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  <header class="top container">
+    <div class="brand">for <em>Roby.</em></div>
+    <div class="top-meta">A letter about love,<br>care &amp; the freedom to choose</div>
   </header>
   <main>
-    <section class="hero layout" aria-labelledby="heroHeading">
+    <section class="hero container" aria-labelledby="heroHeading">
       <div>
-        <div class="eyebrow mini"><span>✦</span> A quiet note from a happy heart.</div>
-        <h1 id="heroHeading">At the end of the day, <em>I find you.</em></h1>
-        <p class="lead">Our days happen in different places. But somehow, even from far away, you've become one of the closest people to my heart.</p>
-        <div class="hero-actions"><button class="main-cta" id="beginBtn" type="button">Read what I wanted to tell you ↘</button><span class="soft-note">No rush. Just you, me, and a quiet moment.</span></div>
+        <div class="eyebrow"><span class="dash" aria-hidden="true"></span>From my heart, without conditions</div>
+        <h1 id="heroHeading">For the life <em>you deserve.</em></h1>
+        <p class="lead">Roby, there is something I want you to know about the way I love you: I want to be a safe place in your life, never a voice that takes your choices away.</p>
+        <a class="read-btn" href="#begin">Read my letter <span aria-hidden="true">↘</span></a>
+        <p class="small-under">No pressure to answer. Just words I truly mean.</p>
       </div>
-      <div class="scene-area">
-        <div class="scene-frame" id="sceneFrame" aria-label="An illustration of two homes under one night sky">
-          <svg viewBox="0 0 520 470" role="img" aria-labelledby="sceneTitle" preserveAspectRatio="xMidYMid slice">
-            <title id="sceneTitle">Two homes at night, connected by a constellation</title>
-            <defs><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18354c"/><stop offset=".7" stop-color="#345163"/><stop offset="1" stop-color="#a07772"/></linearGradient><radialGradient id="moonGlow"><stop stop-color="#fde6b7" stop-opacity=".29"/><stop offset="1" stop-color="#fde6b7" stop-opacity="0"/></radialGradient></defs>
-            <rect width="520" height="470" fill="url(#horizon)"/><circle cx="362" cy="99" r="105" fill="url(#moonGlow)"/><circle cx="362" cy="99" r="29" fill="#f7d8a2"/>
-            <g fill="#d7e7e5" opacity=".87"><circle cx="57" cy="83" r="1.5"/><circle cx="125" cy="124" r="2"/><circle cx="182" cy="69" r="1.5"/><circle cx="239" cy="111" r="1.7"/><circle cx="439" cy="56" r="1.6"/><circle cx="464" cy="158" r="1.8"/><circle cx="295" cy="38" r="1.7"/><circle cx="96" cy="200" r="1.5"/><circle cx="415" cy="225" r="1.8"/></g>
-            <path class="bridge" d="M 137 268 C 156 145, 330 140, 391 258" fill="none" stroke="#f9d399" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 11"/>
-            <path d="M0 350 L38 350 L38 260 L101 260 L101 223 L180 223 L180 360 L251 360 L251 309 L288 309 L288 270 L348 270 L348 340 L375 340 L375 227 L444 227 L444 269 L483 269 L483 344 L520 344 L520 470 L0 470Z" fill="#152a3e"/>
-            <path d="M0 395 L29 395 L29 303 L85 303 L85 349 L119 349 L119 282 L187 282 L187 391 L246 391 L246 342 L307 342 L307 393 L346 393 L346 288 L421 288 L421 396 L468 396 L468 332 L520 332 L520 470 L0 470Z" fill="#102236"/>
-            <g fill="#456075" opacity=".8"><rect x="49" y="329" width="12" height="20"/><rect x="64" y="367" width="10" height="18"/><rect x="159" y="312" width="10" height="17"/><rect x="282" y="362" width="13" height="21"/><rect x="383" y="338" width="12" height="21"/><rect x="452" y="359" width="12" height="19"/><rect x="481" y="366" width="12" height="19"/></g>
-            <rect class="light-window" x="126" y="311" width="28" height="37" rx="2"/><rect class="light-window" x="375" y="314" width="28" height="37" rx="2"/>
-            <path d="M140 311V348 M126 330H154 M389 314V351 M375 333H403" stroke="#273448" stroke-width="3"/>
-            <path d="M0 431 Q 145 400 262 429 T520 425V470H0Z" fill="#0c1a2e"/>
-            <path d="M75 447 L115 447 M385 441 L441 441" stroke="#f0c790" stroke-opacity=".3" stroke-width="1"/>
-          </svg>
-        </div>
-        <button class="scene-switch" type="button" id="lightBtn" aria-pressed="false">✧ Light up our little corner</button>
-        <span class="scene-caption" id="sceneCaption" aria-live="polite">Two different places. The same sky.</span>
+      <div class="compass" role="img" aria-label="Decorative circles of care, trust, and freedom surrounding the words Your future belongs to you">
+        <div class="orbit o1" aria-hidden="true"></div>
+        <div class="orbit o2" aria-hidden="true"></div>
+        <div class="orbit o3" aria-hidden="true"></div>
+        <span class="orbit-chip chip-one" aria-hidden="true">Care</span>
+        <span class="orbit-chip chip-two" aria-hidden="true">Trust</span>
+        <span class="orbit-chip chip-three" aria-hidden="true">Freedom</span>
+        <div class="compass-center"><span class="tiny">Always remember</span><p>Your future belongs to you.</p><span class="star" aria-hidden="true">✧</span></div>
       </div>
     </section>
-    <section class="music-bar" aria-labelledby="songHeading">
-      <div class="music-inner layout">
+    <section class="intro-band" id="begin" aria-label="The heart of this letter">
+      <div class="intro-inner container">
+        <span class="eyebrow">A thought I carry</span>
+        <p>Love should make your world <em>safer and wider</em> — never smaller.</p>
+      </div>
+    </section>
+    <article class="letter container" aria-label="A personal letter to Roby">
+      <section class="chapter" aria-labelledby="chapter1">
+        <div class="chapter-id">01 / The future</div>
         <div>
-          <span class="mini">A song for the little moments</span>
-          <h2 id="songHeading">“Nothing” — Bruno Major</h2>
-          <p>Press play if you'd like, then scroll and read. I picked this because sometimes the most beautiful thing is simply being in each other's lives.</p>
-          <a class="music-fallback" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=ucRVDoFkcxc">Or listen on YouTube ↗</a>
+          <h2 id="chapter1">I care about more than today.</h2>
+          <p>My dear Roby, you've spent so much of your life giving kindness, attention, and understanding to other people. One of my greatest wishes is that you give that same tenderness to yourself.</p>
+          <p>I care about your happiness today, of course. But I also care about the person you'll be in a year, in five years, and in all the beautiful chapters still ahead of you. <strong>I want your dreams to have room to grow, your heart to feel respected, and your peace to be protected.</strong></p>
+          <p>When I offer advice, that is the future I'm thinking about. But advice is all it can ever be. <strong>Your life is yours to live, and your decisions are yours to make.</strong></p>
         </div>
-        <div class="music-player" id="musicPlayer">
-          <button type="button" class="music-start" id="playBtn" aria-label="Play Nothing by Bruno Major on YouTube">
-            <span class="play-disc" aria-hidden="true">▶</span><small>Start our little soundtrack ♫</small>
-          </button>
+      </section>
+      <section class="chapter" aria-labelledby="chapter2">
+        <div class="chapter-id">02 / My hope</div>
+        <div>
+          <h2 id="chapter2">I know the place I hope to have.</h2>
+          <p>I won't hide my feelings behind vague words: <strong>if life gives us that chance, I would love to be your boyfriend one day — and, if we build that future together, your husband.</strong> That's an honest hope in my heart, not a future I believe you owe me.</p>
+          <p>And if our story takes a different shape, I would still treasure the possibility of being your friend, even your best friend, if that remains healthy and right for both of us. My care for you is not a bargain in exchange for a title.</p>
+          <p>If you meet someone else and your heart chooses a different path, I will respect that. I might need time to care for my own feelings too, and I would be honest about it. But I never want my love to become a reason you feel guilty for choosing your life.</p>
+          <blockquote>What matters to me is not simply being chosen. It is treating you well in whatever place we freely share.</blockquote>
         </div>
+      </section>
+      <section class="chapter" aria-labelledby="chapter3">
+        <div class="chapter-id">03 / Loyalty</div>
+        <div>
+          <h2 id="chapter3">Safety is something I want to practice.</h2>
+          <p>I want you to be able to tell me the truth without fear, to share your happiness without jealousy, and to speak about difficult things without feeling judged.</p>
+          <p>Being loyal means more to me than saying beautiful words. It means respecting your trust, being sincere about my intentions, supporting your dreams, honoring your boundaries, and taking responsibility when I make mistakes.</p>
+          <p>I'd love to be someone who makes a heavy day a little lighter — someone you can laugh with, rest beside emotionally, or simply talk to. <strong>I cannot protect you from every disappointment, but I can choose not to add unnecessary pain to your life.</strong></p>
+        </div>
+      </section>
+      <section class="chapter" aria-labelledby="chapter4">
+        <div class="chapter-id">04 / Forgiveness</div>
+        <div>
+          <h2 id="chapter4">A kind heart can still have boundaries.</h2>
+          <p>One of the things I admire about you is your ability to forgive. I hope you never lose that tenderness. I only hope you remember that forgiving someone and giving them the same place in your life are two different decisions.</p>
+          <p>Not everyone needs to be pushed away, and not everyone needs to remain close. Some people belong in our daily lives; others can be wished well from a distance. <strong>Trust can be rebuilt, but it is rebuilt through consistent actions, not through memories alone.</strong></p>
+          <blockquote>You can forgive a person without handing them the same key to your peace.</blockquote>
+        </div>
+      </section>
+      <section class="chapter" aria-labelledby="chapter5">
+        <div class="chapter-id">05 / The punctuation</div>
+        <div>
+          <h2 id="chapter5">Some stories need a comma. Others need a period.</h2>
+          <p>I've been thinking about the punctuation of life. Sometimes we place a comma where a chapter has truly ended. Sometimes we place a period where a patient, honest conversation could have changed everything.</p>
+          <div class="punctuation" aria-label="A reflection on pauses and endings">
+            <div class="punct-card"><span class="punct-symbol" aria-hidden="true">,</span><h3>A comma</h3><p>A pause that allows something healthy, honest, and changed to continue.</p></div>
+            <div class="punct-card"><span class="punct-symbol" aria-hidden="true">.</span><h3>A period</h3><p>An ending that protects peace when a story keeps repeating the same harm.</p></div>
+          </div>
+          <p>The difficult part is recognizing which one belongs where. <strong>Familiarity isn't always safety. Nostalgia isn't always evidence of change. And a hard ending isn't always a mistake.</strong> But neither should fear decide everything for you.</p>
+          <p>I know some parts of the past brought pain, including pain I felt too. I won't pretend reopening those doors would be easy for me. Yet I don't want my hurt to become a rule for your life. I would rather tell you how I feel honestly, and trust you to examine what is truly good for you.</p>
+        </div>
+      </section>
+      <section class="chapter" aria-labelledby="chapter6">
+        <div class="chapter-id">06 / Discernment</div>
+        <div>
+          <h2 id="chapter6">Let your heart speak. Let wisdom answer too.</h2>
+          <p>Feelings are not an enemy. They tell us what matters, what we miss, and what we long for. But a feeling is not always the whole picture. Before a life-changing decision, I hope you give yourself the kindness of time.</p>
+          <p>Look at what happened, what has really changed, what the risks are, and how you feel about yourself when you're near that person. A thoughtful decision does not mean a risk-free life. It means you have looked at the situation honestly and chosen with your eyes open.</p>
+          <p><strong>You've spent so much energy thinking about other people. I hope that this time your own well-being has a place at the center of the conversation.</strong></p>
+        </div>
+      </section>
+    </article>
+    <section class="quote-break" aria-label="A thought to remember">
+      <div class="eyebrow">A thought to keep</div>
+      <p>“The people closest to your heart should be the people with whom you are most free to be yourself.”</p>
+    </section>
+    <section class="reflection-wrap" aria-labelledby="reflectionHeading">
+      <div class="reflection container">
+        <span class="eyebrow">A quiet moment, just for you</span>
+        <h2 id="reflectionHeading">Three questions worth keeping.</h2>
+        <p class="reflection-intro">These aren't questions you need to answer for me. They're for any moment in life when your heart and your thoughts are pulling in different directions. Tap each one, if you'd like.</p>
+        <details>
+          <summary>Has something truly changed, or do I only miss how it once felt?</summary>
+          <p>Real change has a shape: responsibility, consistency, accountability, and different choices over time. It can be beautiful to give another chance when change is real. Missing someone, by itself, cannot tell us whether it is safe.</p>
+        </details>
+        <details>
+          <summary>Do I feel respected, at peace, and free to be myself?</summary>
+          <p>Notice the ordinary moments, not just the promises. Is your voice welcome? Can you say no? Do your feelings matter when there's disagreement? Affection and respect should be able to exist in the same room.</p>
+        </details>
+        <details>
+          <summary>If someone I loved were making this choice, what would I wish for them?</summary>
+          <p>Sometimes we are far more protective of other people's futures than our own. You deserve the same patience, tenderness, and care you would want for someone precious to you.</p>
+        </details>
       </div>
     </section>
-    <div class="layout letter-shell" id="letterStart">
-      <div class="opening fadein">
-        <span class="mini">A note from me to you</span>
-        <p>Roby, there's something I want you to know. <em>Being close to you again has made my days feel brighter.</em></p>
-      </div>
-      <section class="chapter fadein" aria-labelledby="ch1"><div class="chapter-id">01 / The calm</div><div class="chapter-body"><h2 id="ch1">I can feel us close again.</h2>
-        <p>We talked, we understood each other, and what once felt heavy between us feels settled now. There's a kind of peace in that I don't want to take for granted.</p>
-        <p>I feel close to you, Roby. Not because the distance disappeared, but because the warmth between us feels real again. <strong>I want us to enjoy this chapter and appreciate the peace we have found.</strong></p>
-      </div></section>
-      <section class="chapter fadein" aria-labelledby="ch2"><div class="chapter-id">02 / What I felt</div><div class="chapter-body"><h2 id="ch2">You've been on my mind all week.</h2>
-        <p>I kept thinking about you in the middle of ordinary things. And the more I thought of you, the more I missed you. Sometimes I catch myself wishing I could just sit beside you for a while, with no particular reason and nothing to prove.</p>
-        <p>When I was trying to say all this out loud, I almost cried. Not because I was sad, but because I realized just how much you've come to mean to me. <strong>You're not just a passing part of my days. You're someone I treasure, someone I love, and someone I'm genuinely grateful to know.</strong></p>
-      </div></section>
-      <section class="chapter fadein" aria-labelledby="ch3"><div class="chapter-id">03 / My intention</div><div class="chapter-body"><h2 id="ch3">I want to be good to your heart.</h2>
-        <p>When I say I want to care for you, I don't mean I want to control your world or be the answer to every problem. I mean I want to be loyal to the trust between us, treat your feelings with respect, cheer for your dreams, and take your happiness seriously.</p>
-        <p>I want you to feel safe being yourself around me — laughing, being quiet, having a hard day, or telling me something difficult. I can't promise to make every problem small, but <strong>I can promise not to make your day heavier when what you need is kindness.</strong></p>
-        <p class="quote-line">If I can be a place of rest in your life, even for a few minutes, that would mean so much to me.</p>
-      </div></section>
-      <section class="chapter fadein" aria-labelledby="ch4"><div class="chapter-id">04 / The everyday</div><div class="chapter-body"><h2 id="ch4">Two busy lives. One beautiful connection.</h2>
-        <p>There are days when you're busy caring for Rawaf, and days when I'm completely focused on my project. We each have responsibilities, tired evenings, and moments when we simply need time to ourselves. <strong>None of that makes what we have less meaningful.</strong></p>
-        <div class="dayband" aria-label="Our different days">
-          <div><div class="person">Your day ☼</div><p class="tiny">The care you give, the things you do, the life you live.</p></div>
-          <div class="connector" aria-hidden="true">✧</div>
-          <div><div class="person">My day ☼</div><p class="tiny">My work, my project, the dreams I'm building.</p></div>
-        </div>
-        <p>And when the day slows down, I love the thought of finding each other again. Sometimes for a long conversation, sometimes for a laugh, and sometimes just a simple goodnight. No timetable. No obligation. Just that feeling of being welcome in each other's lives.</p>
-        <p>I hope our little moments can recharge us, rather than ask more energy from us. <strong>I hope we keep being a peaceful place to return to, whenever we can.</strong></p>
-      </div></section>
-      <section class="chapter fadein" aria-labelledby="ch5"><div class="chapter-id">05 / Beyond the screen</div><div class="chapter-body"><h2 id="ch5">You're more than someone I play with.</h2>
-        <p>I love the laughter we share in PUBG, but you mean so much more to me than the game. I want to know your good news, your worries, your silly thoughts, the things you're dreaming about, and the moments you don't know how to explain.</p>
-        <p>With you, life feels more colorful — <strong>not because my life is empty without you, but because having you in it adds something beautiful.</strong> I want to be a friend you can always be yourself with, and someone who keeps choosing to know you better.</p>
-      </div></section>
-      <section class="chapter fadein" aria-labelledby="ch6"><div class="chapter-id">06 / The choice</div><div class="chapter-body"><h2 id="ch6">Let's keep choosing this, gently.</h2>
-        <p>I know a beautiful connection doesn't take care of itself. It takes attention, honesty, patience, and effort from both sides. I see the effort you make, and I appreciate it. I want you to see mine in my actions too — not just in a page like this.</p>
-        <p>I don't want either of us to feel that love is a duty, or that every quiet evening needs an explanation. I want our closeness to be something we both choose freely: a little kindness, a little curiosity, a little space, and a little more care tomorrow.</p>
-        <div class="pull"><p>More than being part of your routine, I want to be someone who makes the ordinary days feel a little warmer.</p></div>
-      </div></section>
-    </div>
-    <section class="end-section" aria-labelledby="lastHeading">
-      <div class="layout">
-        <div class="mini">One last thing, my Roby</div>
-        <h2 id="lastHeading">You feel like <em>home.</em></h2>
-        <p class="end-copy">Not a place I need to hold on to tightly. A place where I can breathe, be myself, and feel close to someone I love — even when we're miles apart.</p>
-        <div class="end-ornament" aria-hidden="true">✦</div>
-        <p class="end-copy">There is more love in my heart for you than I know how to put into words. And I don't need to explain it perfectly tonight.</p>
-        <p class="small-promise">I just want to keep showing you, in the little ways that matter. And I hope we keep giving each other a reason to look forward to tomorrow. ♡</p>
+    <section class="prayer container" aria-labelledby="prayerHeading">
+      <div class="prayer-card">
+        <span class="eyebrow">A prayer from my heart</span>
+        <h2 id="prayerHeading">May God guide you gently.</h2>
+        <p>I pray that God gives you clarity when life feels confusing, courage when you need to protect your peace, and wisdom to recognize the love and friendships that are truly good for you.</p>
+        <p>And if you ever take a difficult turn, I pray that you find light, guidance, and another opportunity to walk toward what is good. I don't claim to know every answer or to speak for God's will. I simply want you to be blessed, safe, and deeply loved.</p>
+        <p>I love you for who you are, Roby — <strong>not for what you can give me, promise me, or become for me.</strong> I care about your present and your future. And I want my choices to reflect that, with honesty toward both of us.</p>
+        <p class="signature">With love, always sincere. ♡</p>
       </div>
     </section>
-    <section class="kiss-ending" aria-label="One last little kiss for Roby">
-      <span class="kiss-kicker mini">One last little thing, my love ✦</span>
-      <figure class="kiss-portrait">
-        <img src="data:image/webp;base64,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" alt="A special moment from our video call together" width="709" height="1536" loading="lazy" decoding="async">
-        <figcaption>
-          <strong>I love you, Roby. ♡</strong>
-          <span>And this is exactly what I wish I could do right now: lean in and leave a gentle kiss on your cheek.</span>
-        </figcaption>
-      </figure>
+    <section class="last-section container" aria-labelledby="lastHeading">
+      <span class="eyebrow closing-label">Before you close this page</span>
+      <h2 id="lastHeading">I want my love to feel like care, <em>not a condition.</em></h2>
+      <p class="last-intro">There's one last thought I wanted to leave with you. You can open it whenever you feel like it.</p>
+      <button class="reveal-btn" id="revealBtn" aria-controls="lastNote" aria-expanded="false" type="button">One last promise from me ♡</button>
+      <div class="last-note" id="lastNote" hidden role="region" aria-label="A final promise">
+        <p>“I hope I get to share a beautiful future with you. Whatever shape that future takes, I will do my best to honor your trust, care for your heart, and never ask you to become smaller to make room for my feelings.”</p>
+        <small>You're precious to me, Roby. And the decisions that shape your life deserve patience, truth, and tenderness. ♡</small>
+      </div>
     </section>
   </main>
-  <footer class="footer layout">From my side of the distance, with all my love. &nbsp; ✦ &nbsp; For Roby.</footer>
+  <footer class="footer container"><span>Written with respect for your heart and your choices.</span><span>For Roby ♡</span></footer>
   <script>
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const sceneFrame = document.getElementById('sceneFrame');
-    const lightBtn = document.getElementById('lightBtn');
-    const sceneCaption = document.getElementById('sceneCaption');
-    lightBtn.addEventListener('click', () => {
-      const lit = sceneFrame.classList.toggle('lit');
-      lightBtn.setAttribute('aria-pressed', String(lit));
-      lightBtn.textContent = lit ? '✧ Our lights are on' : '✧ Light up our little corner';
-      sceneCaption.textContent = lit ? 'Different windows. The same feeling of being close. ♡' : 'Two different places. The same sky.';
-    });
-    document.getElementById('beginBtn').addEventListener('click', () => {
-      document.getElementById('letterStart').scrollIntoView({behavior: reducedMotion ? 'auto' : 'smooth',block:'start'});
-    });
-    document.getElementById('playBtn').addEventListener('click', () => {
-      const player = document.getElementById('musicPlayer');
-      const iframe = document.createElement('iframe');
-      iframe.title = 'Bruno Major — Nothing (official lyric and chord video)';
-      iframe.src = 'https://www.youtube-nocookie.com/embed/ucRVDoFkcxc?autoplay=1&playsinline=1&rel=0';
-      iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
-      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-      iframe.allowFullscreen = true;
-      player.replaceChildren(iframe);
-    });
-    const targets = document.querySelectorAll('.fadein');
-    if ('IntersectionObserver' in window && !reducedMotion) {
-      const observer = new IntersectionObserver(entries => {
-        for (const entry of entries) if (entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
-      },{threshold:.07,rootMargin:'0px 0px 50px 0px'});
-      targets.forEach(el=>observer.observe(el));
-    } else targets.forEach(el=>el.classList.add('is-visible'));
+    (() => {
+      const progress = document.getElementById('readingProgress');
+      const updateProgress = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.width = (max > 0 ? Math.max(0, Math.min(100, window.scrollY / max * 100)) : 100) + '%';
+      };
+      window.addEventListener('scroll', updateProgress, {passive:true});
+      window.addEventListener('resize', updateProgress);
+      updateProgress();
+      const button = document.getElementById('revealBtn');
+      const note = document.getElementById('lastNote');
+      button.addEventListener('click', () => {
+        const opening = note.hidden;
+        note.hidden = !opening;
+        button.setAttribute('aria-expanded', String(opening));
+        button.textContent = opening ? 'Keep this thought close ♡' : 'One last promise from me ♡';
+        if (opening) note.scrollIntoView({block:'nearest', behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+      });
+    })();
   </script>
 </body>
 </html>
